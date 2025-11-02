@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\models\\iti_newcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\models\\iti_newcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\unitwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\unitwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|f:\\.net\\iti 4 mounth\\api\\apiproject\\apiproject\\apiproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77305C0C-E76D-4E82-BC6D-E9C736DF7F57}|ApiProject\\ApiProject.csproj|solutionrelative:apiproject\\apiproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\UnitWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ApiProject\\UnitWork\\UnitOfWork.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\UnitWork\\UnitOfWork.cs",
+              "RelativeToolTip": "ApiProject\\UnitWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:08:37.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Repository\\GenericRepository.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "ApiProject\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T10:44:08.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseRepo.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Repository\\CourseRepo.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Repository\\CourseRepo.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Repository\\CourseRepo.cs",
+              "RelativeToolTip": "ApiProject\\Repository\\CourseRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T10:38:49.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Controllers\\CourseController.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "ApiProject\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:20:53.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Program.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Program.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Program.cs",
+              "RelativeToolTip": "ApiProject\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:16:08.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiProject\\appsettings.json",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\appsettings.json",
+              "RelativeToolTip": "ApiProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T11:13:12.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITI_newContext.cs",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Models\\ITI_newContext.cs",
+              "RelativeDocumentMoniker": "ApiProject\\Models\\ITI_newContext.cs",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\Models\\ITI_newContext.cs",
+              "RelativeToolTip": "ApiProject\\Models\\ITI_newContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:11:14.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiProject.csproj",
+              "DocumentMoniker": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\ApiProject.csproj",
+              "RelativeDocumentMoniker": "ApiProject\\ApiProject.csproj",
+              "ToolTip": "F:\\.net\\ITI 4 mounth\\API\\ApiProject\\ApiProject\\ApiProject.csproj",
+              "RelativeToolTip": "ApiProject\\ApiProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T10:58:10.001Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
